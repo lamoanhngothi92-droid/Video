@@ -18,6 +18,14 @@ from pathlib import Path
 GOC = Path("goc4k/v3")
 PHUDE = Path("goc_phude/v3")
 K4 = "--4k" in sys.argv
+# Tắt nhạc sự kiện thu dính lúc quay, giữ giọng người (MC, dẫn chương trình, bốc thăm, hô khẩu hiệu)
+# + tiếng hiệu ứng chữ. Giọng tách bằng Demucs (htdemucs, 2 phần) vào goc_giong/tach/htdemucs/<clip>/vocals.wav:
+#   .venv/bin/python -m demucs --two-stems=vocals -n htdemucs -o goc_giong/tach goc_giong/tam/<clip>.wav
+TACH_NHAC = True
+GIONG = Path("goc_giong/tach/htdemucs")
+# Âm lượng giọng ở cảnh chèn có người dẫn trên sân khấu / bốc thăm (cảnh khác giữ như cũ)
+VOL_GIONG = {"0745": 0.9, "0749": 0.9, "0750": 0.9, "0751": 0.9, "0752": 0.9,
+             "0671": 0.7, "0723": 0.7, "0733": 0.7, "0735": 0.7, "0704": 0.5}
 OUT = Path("public/v3_4k" if K4 else "public/v3")
 DATA = Path("src/video3/data.json")
 W, H = (3840, 2160) if K4 else (1920, 1080)
@@ -328,6 +336,23 @@ def main():
     if not jpg.exists():
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-sseof", "-0.1", "-i", str(OUT / "b_0756_1.mp4"),
                         "-frames:v", "1", "-q:v", "2", str(jpg)], check=True)
+    for c in chen:
+        if 0 < c["vol"] < 1.0 and c["k"] in VOL_GIONG:
+            c["vol"] = VOL_GIONG[c["k"]]
+    # Thay tiếng gốc (có nhạc sự kiện) bằng phần giọng đã tách, hình giữ nguyên (-c:v copy)
+    if TACH_NHAC:
+        for v in viec:
+            dich = OUT / f"{v['ten']}.mp4"
+            dau = OUT / f"{v['ten']}.giong"
+            if dau.exists():
+                continue
+            tam = OUT / f"{v['ten']}.tam.mp4"
+            subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(dich), "-ss", f"{v['vao']:.3f}",
+                            "-i", str(GIONG / v["k"] / "vocals.wav"), "-map", "0:v", "-map", "1:a",
+                            "-af", f"aresample=48000,apad,atrim=duration={v['T']:.3f}",
+                            "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", str(tam)], check=True)
+            tam.replace(dich)
+            dau.write_text("ok")
     data = {
         "anhCuoi": anh_cuoi, "tongGiay": round(tong, 3), "sfx": gon, "canh": canh, "chen": chen, "phuDe": phude,
         "chuKhoa": chukhoa, "the": the, "hookHet": hook_het,

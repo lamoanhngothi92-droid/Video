@@ -303,7 +303,7 @@
    "dur": 1.0,
    "mo": false,
    "ra": false,
-   "vol": 0.35,
+   "vol": 0.5,
    "k": "0704",
    "noi": false
   },
@@ -423,7 +423,7 @@
    "dur": 3.0,
    "mo": true,
    "ra": false,
-   "vol": 0.25,
+   "vol": 0.5,
    "k": "0704",
    "noi": false
   },
@@ -443,7 +443,7 @@
    "dur": 4.5,
    "mo": true,
    "ra": false,
-   "vol": 0.25,
+   "vol": 0.7,
    "k": "0723",
    "noi": false
   },
@@ -453,7 +453,7 @@
    "dur": 4.2,
    "mo": false,
    "ra": false,
-   "vol": 0.25,
+   "vol": 0.7,
    "k": "0733",
    "noi": false
   },
@@ -463,7 +463,7 @@
    "dur": 5.0,
    "mo": false,
    "ra": false,
-   "vol": 0.25,
+   "vol": 0.7,
    "k": "0735",
    "noi": false
   },
@@ -483,7 +483,7 @@
    "dur": 4.5,
    "mo": true,
    "ra": false,
-   "vol": 0.3,
+   "vol": 0.9,
    "k": "0745",
    "noi": false
   },
@@ -493,7 +493,7 @@
    "dur": 5.0,
    "mo": false,
    "ra": false,
-   "vol": 0.3,
+   "vol": 0.9,
    "k": "0749",
    "noi": false
   },
@@ -503,7 +503,7 @@
    "dur": 5.0,
    "mo": false,
    "ra": false,
-   "vol": 0.3,
+   "vol": 0.9,
    "k": "0750",
    "noi": false
   },
@@ -513,7 +513,7 @@
    "dur": 5.0,
    "mo": false,
    "ra": false,
-   "vol": 0.3,
+   "vol": 0.9,
    "k": "0751",
    "noi": false
   },
@@ -523,7 +523,7 @@
    "dur": 5.3,
    "mo": false,
    "ra": false,
-   "vol": 0.3,
+   "vol": 0.9,
    "k": "0752",
    "noi": false
   },
@@ -533,7 +533,7 @@
    "dur": 5.0,
    "mo": true,
    "ra": false,
-   "vol": 0.3,
+   "vol": 0.7,
    "k": "0671",
    "noi": false
   },
