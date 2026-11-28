@@ -24,8 +24,10 @@ K4 = "--4k" in sys.argv
 TACH_NHAC = True
 GIONG = Path("goc_giong/tach/htdemucs")
 # Âm lượng giọng ở cảnh chèn có người dẫn trên sân khấu / bốc thăm (cảnh khác giữ như cũ)
-VOL_GIONG = {"0745": 0.9, "0749": 0.9, "0750": 0.9, "0751": 0.9, "0752": 0.9,
-             "0671": 0.7, "0723": 0.7, "0733": 0.7, "0735": 0.7, "0704": 0.5}
+# Chỉ những clip có người nói thật (kiểm tra bằng Whisper trên phần giọng đã tách) mới giữ tiếng;
+# clip còn lại phần "giọng" chỉ là ca sĩ trong nhạc sự kiện + tiếng ồn → tắt hẳn (vol 0).
+VOL_GIONG = {"0733": 0.8, "0745": 0.9, "0750": 0.9, "0751": 0.9, "0752": 0.9,
+             "0700": 1.0, "0754": 1.0, "0756": 1.0}
 OUT = Path("public/v3_4k" if K4 else "public/v3")
 DATA = Path("src/video3/data.json")
 W, H = (3840, 2160) if K4 else (1920, 1080)
@@ -337,8 +339,8 @@ def main():
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-sseof", "-0.1", "-i", str(OUT / "b_0756_1.mp4"),
                         "-frames:v", "1", "-q:v", "2", str(jpg)], check=True)
     for c in chen:
-        if 0 < c["vol"] < 1.0 and c["k"] in VOL_GIONG:
-            c["vol"] = VOL_GIONG[c["k"]]
+        if TACH_NHAC and c["vol"] > 0:
+            c["vol"] = VOL_GIONG.get(c["k"], 0)
     # Thay tiếng gốc (có nhạc sự kiện) bằng phần giọng đã tách, hình giữ nguyên (-c:v copy)
     if TACH_NHAC:
         for v in viec:

@@ -283,7 +283,7 @@
    "dur": 0.95,
    "mo": false,
    "ra": false,
-   "vol": 0.35,
+   "vol": 0,
    "k": "0697",
    "noi": false
   },
@@ -293,7 +293,7 @@
    "dur": 0.9,
    "mo": false,
    "ra": false,
-   "vol": 0.35,
+   "vol": 0,
    "k": "0742",
    "noi": false
   },
@@ -303,7 +303,7 @@
    "dur": 1.0,
    "mo": false,
    "ra": false,
-   "vol": 0.5,
+   "vol": 0,
    "k": "0704",
    "noi": false
   },
@@ -323,7 +323,7 @@
    "dur": 2.772588722239781,
    "mo": true,
    "ra": false,
-   "vol": 0.2,
+   "vol": 0,
    "k": "0718",
    "noi": false
   },
@@ -333,7 +333,7 @@
    "dur": 7.25,
    "mo": false,
    "ra": false,
-   "vol": 0.2,
+   "vol": 0,
    "k": "0718",
    "noi": true
   },
@@ -343,7 +343,7 @@
    "dur": 4.250938929191688,
    "mo": false,
    "ra": true,
-   "vol": 0.2,
+   "vol": 0,
    "k": "0718",
    "noi": true
   },
@@ -373,7 +373,7 @@
    "dur": 3.0,
    "mo": false,
    "ra": false,
-   "vol": 0.25,
+   "vol": 0,
    "k": "0676",
    "noi": false
   },
@@ -383,7 +383,7 @@
    "dur": 3.4,
    "mo": false,
    "ra": false,
-   "vol": 0.25,
+   "vol": 0,
    "k": "0688",
    "noi": false
   },
@@ -393,7 +393,7 @@
    "dur": 2.9,
    "mo": false,
    "ra": false,
-   "vol": 0.25,
+   "vol": 0,
    "k": "0744",
    "noi": false
   },
@@ -403,7 +403,7 @@
    "dur": 4.5,
    "mo": false,
    "ra": false,
-   "vol": 0.25,
+   "vol": 0,
    "k": "0681",
    "noi": false
   },
@@ -413,7 +413,7 @@
    "dur": 3.8,
    "mo": false,
    "ra": true,
-   "vol": 0.25,
+   "vol": 0,
    "k": "0697",
    "noi": false
   },
@@ -423,7 +423,7 @@
    "dur": 3.0,
    "mo": true,
    "ra": false,
-   "vol": 0.5,
+   "vol": 0,
    "k": "0704",
    "noi": false
   },
@@ -443,7 +443,7 @@
    "dur": 4.5,
    "mo": true,
    "ra": false,
-   "vol": 0.7,
+   "vol": 0,
    "k": "0723",
    "noi": false
   },
@@ -453,7 +453,7 @@
    "dur": 4.2,
    "mo": false,
    "ra": false,
-   "vol": 0.7,
+   "vol": 0.8,
    "k": "0733",
    "noi": false
   },
@@ -463,7 +463,7 @@
    "dur": 5.0,
    "mo": false,
    "ra": false,
-   "vol": 0.7,
+   "vol": 0,
    "k": "0735",
    "noi": false
   },
@@ -473,7 +473,7 @@
    "dur": 3.5,
    "mo": false,
    "ra": false,
-   "vol": 0.25,
+   "vol": 0,
    "k": "0742",
    "noi": false
   },
@@ -493,7 +493,7 @@
    "dur": 5.0,
    "mo": false,
    "ra": false,
-   "vol": 0.9,
+   "vol": 0,
    "k": "0749",
    "noi": false
   },
@@ -533,7 +533,7 @@
    "dur": 5.0,
    "mo": true,
    "ra": false,
-   "vol": 0.7,
+   "vol": 0,
    "k": "0671",
    "noi": false
   },
