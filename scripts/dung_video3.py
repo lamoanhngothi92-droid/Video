@@ -157,7 +157,7 @@ def main():
     def di_vao():
         """Trọn clip 0718: 2 MC đi từ sân ngoài → cửa kính → sảnh → hội trường, liền một mạch.
         Chậm ở ngoài sân, tua nhanh qua sảnh, chậm dần khi vào hội trường."""
-        doan = [(0.0, 4.0, 1.2, 3.0), (4.0, 18.5, 3.0, 3.0), (18.5, 24.0, 3.0, 1.0)]
+        doan = [(0.0, 4.0, 1.0, 2.0), (4.0, 18.5, 2.0, 2.0), (18.5, 24.2, 2.0, 1.0)]
         for n, (x, y, s0, s1) in enumerate(doan):
             L = y - x
             T = L / s0 if s0 == s1 else L * math.log(s1 / s0) / (s1 - s0)
@@ -179,16 +179,16 @@ def main():
     c = tu_chu("0732", 42) - 0.05  # "để cập nhật thông tin về dự án"
     broll("0713", 5.0, c - a, 2.0, 1.0, vol=0, at=a, mo=True)
     kw(a, c, [["nho", "rất"], ["to", "ĐÔNG KHÁCH"]], vt="giua")
-    broll("0743", 0.3, het0732 - c, 1.5, 1.0, vol=0, at=c)
+    broll("0743", 0.3, het0732 - c, 1.2, 1.0, vol=0, at=c)
     kw(c, het0732 + 0.4, [["nho", "cập nhật"], ["to", "THÔNG TIN DỰ ÁN"]], vt="giua")
 
     # ===== 5. Chùm không khí sự kiện =====
     s = t
-    broll("0676", 0.1, 1.25, 2.0, 1.0, vol=0.25)
-    broll("0688", 0.4, 1.25, 2.2, 1.0, vol=0.25)
-    broll("0744", 0.2, 1.15, 1.8, 1.0, vol=0.25)
-    broll("0681", 0.4, 1.3, 2.0, 1.0, vol=0.25)
-    broll("0697", 5.5, 1.5, 2.0, 0.8, vol=0.25, ra=True)
+    broll("0676", 0.2, 3.0, 1.0, 1.0, vol=0.25)
+    broll("0688", 0.2, 3.4, 1.0, 1.0, vol=0.25)
+    broll("0744", 0.0, 2.9, 1.0, 1.0, vol=0.25)
+    broll("0681", 0.3, 4.5, 1.2, 1.0, vol=0.25)
+    broll("0697", 5.0, 3.5, 1.2, 1.0, vol=0.25, ra=True)
     kw(s + 0.3, s + 2.3, [["nho", "không khí"], ["to", "SÔI ĐỘNG"]], vt="tam")
     chum1 = (s, t)
 
@@ -204,32 +204,32 @@ def main():
                 "so": "02", "nho": "Chính sách", "to": "BÁN HÀNG MỚI", "hang": 1})
 
     # ===== 7–8. Hội trường → diễn giả nói về thị trường =====
-    broll("0704", 4.0, 1.1, 3.0, 1.3, vol=0.25, mo=True)
-    s = broll("0700", 2.7, 3.0, 1.0, 1.0, vol=1.0, phude_tu=(10, 20))
+    broll("0704", 4.0, 3.0, 1.5, 1.0, vol=0.25, mo=True)
+    s = broll("0700", 2.7, 3.6, 1.0, 1.0, vol=1.0, phude_tu=(10, 20))
     kw(s + 0.1, s + 1.6, [["so", "01"], ["nho", "tiềm năng"], ["to", "THỊ TRƯỜNG HẠ LONG"]], vt="traiduoi", co=0.75)
 
     # ===== 9. Chùm chính sách bán hàng =====
-    s = broll("0723", 1.0, 1.9, 2.5, 1.0, vol=0.25, mo=True)
-    broll("0733", 0.5, 1.9, 2.0, 1.0, vol=0.25)
-    s2 = broll("0735", 2.0, 2.1, 2.5, 1.0, vol=0.25)
-    broll("0742", 3.5, 1.7, 2.0, 1.0, vol=0.25)
+    s = broll("0723", 0.5, 4.5, 1.3, 1.0, vol=0.25, mo=True)
+    broll("0733", 0.3, 4.2, 1.2, 1.0, vol=0.25)
+    s2 = broll("0735", 1.0, 5.0, 1.3, 1.0, vol=0.25)
+    broll("0742", 3.0, 3.2, 1.2, 1.0, vol=0.25)
     kw(s + 0.2, s + 1.7, [["so", "02"], ["to", "CHÍNH SÁCH"], ["to", "BÁN HÀNG MỚI"]], vt="thap", co=0.85)
     kw(s2 + 0.2, s2 + 1.6, [["nho", "tiêu chuẩn"], ["to", "BÀN GIAO HOÀN THIỆN"]], vt="thap", co=0.85, mau="cam")
 
     # ===== 10. Chùm bốc thăm – trao quà =====
-    s = broll("0745", 0.3, 2.1, 2.0, 1.0, vol=0.3, mo=True)
-    broll("0749", 1.0, 2.2, 3.0, 1.0, vol=0.3)
-    s2 = broll("0750", 1.0, 1.8, 3.0, 1.0, vol=0.3)
-    broll("0751", 1.0, 2.5, 5.0, 1.0, vol=0.3)
-    broll("0752", 2.0, 2.5, 6.0, 1.0, vol=0.3)
+    s = broll("0745", 0.2, 4.5, 1.0, 1.0, vol=0.3, mo=True)
+    broll("0749", 0.5, 5.0, 1.3, 1.0, vol=0.3)
+    s2 = broll("0750", 0.5, 5.0, 1.3, 1.0, vol=0.3)
+    broll("0751", 1.0, 5.0, 2.0, 1.0, vol=0.3)
+    broll("0752", 2.0, 5.0, 2.5, 1.0, vol=0.3)
     kw(s + 0.2, s + 1.6, [["nho", "bốc thăm"], ["to", "MAY MẮN"]], vt="tren", mau="cam")
     kw(s2 + 0.1, s2 + 1.6, [["nho", "rất nhiều"], ["to", "QUÀ TẶNG HẤP DẪN"]], vt="tren", co=0.9, mau="cam")
     qua = (s, t)
 
     # ===== 11. Ảnh đội ngũ + ảnh tập thể (giữ tiếng đếm 1, 2, 3) =====
-    s = broll("0671", 1.0, 2.5, 2.0, 1.0, vol=0.3, mo=True)
+    s = broll("0671", 0.5, 5.0, 1.3, 1.0, vol=0.3, mo=True)
     kw(s + 0.2, s + 1.6, [["tay", "Dấu ấn"], ["to", "DI SẢN"]], vt="tren", mau="cam")
-    s = broll("0754", 0.45, 3.1, 1.0, 1.0, vol=1.0)
+    s = broll("0754", 0.3, 5.8, 1.0, 1.0, vol=1.0)
     kw(s + 0.3, s + 1.8, [["to", "KIẾN TẠO TƯƠNG LAI"]], vt="tren", co=0.85, mau="cam")
 
     # ===== 12–13. Kết: ảnh tập thể vẫy tay chậm + thanh liên hệ + LÂM OANH VINHOMES mờ mờ =====
