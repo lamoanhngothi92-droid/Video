@@ -220,9 +220,10 @@ const chiaTrang = (phuDe: Caption[]): Trang[] => {
     hienTai.push(w);
   });
   dong();
-  // giữ trang trên màn hình tới khi trang sau bắt đầu
+  // giữ trang trên màn hình tới khi trang sau bắt đầu, nhưng tắt sau tối đa 1,2 giây
+  // khi không còn lời (vd: đoạn cảnh chèn không lời giữa 2 câu)
   trang.forEach((t, i) => {
-    if (trang[i + 1]) t.ketThuc = trang[i + 1].batDau;
+    t.ketThuc = Math.min(trang[i + 1] ? trang[i + 1].batDau : Infinity, t.ketThuc + 1200);
   });
   return trang;
 };

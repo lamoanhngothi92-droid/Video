@@ -90,29 +90,45 @@ def main():
             phude.append({"text": " " + w["text"], "startMs": round(ws * 1000), "endMs": round(we * 1000),
                           "timestampMs": round(ws * 1000), "confidence": 1})
 
-    def mc(k):
-        """Clip MC nói (giữ tiếng), cắt khoảng lặng > 0,4 s; đoạn sau phóng nhẹ để che chỗ cắt."""
+    def mc(k, tach=None, giua=None):
+        """Clip MC nói (giữ tiếng), cắt khoảng lặng > 0,4 s; đoạn sau phóng nhẹ để che chỗ cắt.
+        tach=i: tách đoạn trước chữ số i và gọi giua() để chèn cảnh khác vào giữa."""
         nonlocal t
         dem[k] += 1
         viec.append({"ten": f"mc_{k}", "k": k, "vao": 0.0, "T": do_dai(nguon(k)), "s0": 1, "s1": 1})
-        for n, (a, b, ds) in enumerate(chia_doan(doc_chu(k))):
+        doan = []
+        for a, b, ds in chia_doan(doc_chu(k)):
+            idx = [w["i"] for w in ds]
+            if tach in idx[1:]:
+                j = idx.index(tach)
+                doan.append((a, ds[j - 1]["end"] + PAD_SAU, ds[:j]))
+                doan.append(("giua", None, None))
+                doan.append((ds[j]["start"] - PAD_TRUOC, b, ds[j:]))
+            else:
+                doan.append((a, b, ds))
+        n = -1
+        for a, b, ds in doan:
+            if a == "giua":
+                giua()
+                continue
+            n += 1
             canh.append({"src": f"{OUT.name}/mc_{k}.mp4", "from": t, "in": a, "dur": b - a,
                          "zoom": 1.0 if n % 2 == 0 else 1.07})
             them_chu(ds, t, a, k)
             t += b - a
 
-    def broll(k, vao, T, s0, s1=1.0, vol=0.22, at=None, mo=False, ra=False, phude_tu=None):
+    def broll(k, vao, T, s0, s1=1.0, vol=0.22, at=None, mo=False, ra=False, phude_tu=None, du=DU, noi=False):
         """Cảnh chèn có speed ramp s0 → s1. at=None: nối tiếp trên dòng thời gian (t tăng)."""
         nonlocal t
         dem[k] += 1
         ten = f"b_{k}_{dem[k]}"
-        L = can_vao(T + DU, s0, s1)
+        L = can_vao(T + du, s0, s1)
         dd = do_dai(nguon(k))
         assert vao + L <= dd + 0.05, f"{k}: cần {vao + L:.2f}s nhưng clip chỉ {dd:.2f}s"
-        viec.append({"ten": ten, "k": k, "vao": vao, "T": T + DU, "s0": s0, "s1": s1, "L": L})
+        viec.append({"ten": ten, "k": k, "vao": vao, "T": T + du, "s0": s0, "s1": s1, "L": L})
         tu = t if at is None else at
         chen.append({"src": f"{OUT.name}/{ten}.mp4", "from": tu, "dur": T, "mo": mo, "ra": ra,
-                     "vol": vol, "k": k})
+                     "vol": vol, "k": k, "noi": noi})
         if phude_tu:  # lời thật trong cảnh chèn (tốc độ 1x)
             chu = [w for w in doc_chu(k) if phude_tu[0] <= w["i"] <= phude_tu[1]]
             them_chu(chu, tu, vao, k)
@@ -138,21 +154,30 @@ def main():
     kw(1.42, t + 0.05, [["tay", "Dấu ấn"], ["to", "DI SẢN"]], vt="tam", co=1.25, mau="cam")
     hook_het = t
 
-    # ===== 2–4. MC trước sảnh =====
-    mc("0732")
+    def di_vao():
+        """Trọn clip 0718: 2 MC đi từ sân ngoài → cửa kính → sảnh → hội trường, liền một mạch.
+        Chậm ở ngoài sân, tua nhanh qua sảnh, chậm dần khi vào hội trường."""
+        doan = [(0.0, 4.0, 1.2, 3.0), (4.0, 18.5, 3.0, 3.0), (18.5, 24.0, 3.0, 1.0)]
+        for n, (x, y, s0, s1) in enumerate(doan):
+            L = y - x
+            T = L / s0 if s0 == s1 else L * math.log(s1 / s0) / (s1 - s0)
+            cuoi = n == len(doan) - 1
+            broll("0718", x, T, s0, s1, vol=0.2, mo=n == 0, ra=cuoi, du=DU if cuoi else 0.12, noi=n > 0)
+
+    # ===== 2–4. MC trước sảnh – chèn cảnh 2 MC đi vào sự kiện giữa 2 câu =====
+    mc("0732", tach=27, giua=di_vao)
     het0732 = t
     kw(tu_chu("0732", 4), het_chu("0732", 8) + 0.3,
        [["nho", "dự án"], ["to", "VINHOMES GLOBAL GATE"], ["tay", "Hạ Long"]], vt="tren", co=0.8)
     a, b = tu_chu("0732", 9) - 0.05, tu_chu("0732", 18) - 0.05  # "sẵn sàng đón chào quý khách tại sự kiện"
-    broll("0718", 0.3, b - a, 1.6, 1.0, vol=0, at=a, mo=True, ra=True)
+    broll("0713", 0.2, b - a, 1.6, 1.0, vol=0, at=a, mo=True, ra=True)
     kw(tu_chu("0732", 18), het_chu("0732", 26) + 0.35,
        [["tay", "Dấu ấn Di sản"], ["to", "KIẾN TẠO TƯƠNG LAI"]], vt="tren", co=0.85)
     kw(tu_chu("0732", 27), het_chu("0732", 30) + 0.3, [["nho", "ngay từ"], ["so", "9H SÁNG"]], vt="trai")
     a = tu_chu("0732", 31) - 0.05  # "rất đông khách hàng đã có mặt tại sự kiện"
     m = tu_chu("0732", 37) - 0.05
     c = tu_chu("0732", 42) - 0.05  # "để cập nhật thông tin về dự án"
-    broll("0713", 0.2, m - a, 2.0, 1.0, vol=0, at=a, mo=True)
-    broll("0718", 9.5, c - m, 1.8, 1.0, vol=0, at=m)
+    broll("0713", 5.0, c - a, 2.0, 1.0, vol=0, at=a, mo=True)
     kw(a, c, [["nho", "rất"], ["to", "ĐÔNG KHÁCH"]], vt="giua")
     broll("0743", 0.3, het0732 - c, 1.5, 1.0, vol=0, at=c)
     kw(c, het0732 + 0.4, [["nho", "cập nhật"], ["to", "THÔNG TIN DỰ ÁN"]], vt="giua")
@@ -162,7 +187,6 @@ def main():
     broll("0676", 0.1, 1.25, 2.0, 1.0, vol=0.25)
     broll("0688", 0.4, 1.25, 2.2, 1.0, vol=0.25)
     broll("0744", 0.2, 1.15, 1.8, 1.0, vol=0.25)
-    broll("0718", 17.0, 1.3, 3.0, 1.2, vol=0.25)
     broll("0681", 0.4, 1.3, 2.0, 1.0, vol=0.25)
     broll("0697", 5.5, 1.5, 2.0, 0.8, vol=0.25, ra=True)
     kw(s + 0.3, s + 2.3, [["nho", "không khí"], ["to", "SÔI ĐỘNG"]], vt="tam")
@@ -248,7 +272,7 @@ def main():
         lien = i > 0 and abs(chen[i - 1]["from"] + chen[i - 1]["dur"] - c["from"]) < 0.05
         if c["mo"]:
             sfx.append({"ten": "luot", "from": c["from"] - 0.25, "vol": 0.3})
-        elif lien:
+        elif lien and not c.get("noi"):
             n = sum(1 for x in sfx if x["ten"].startswith("go")) % 6 + 1
             sfx.append({"ten": f"go{n}", "from": c["from"], "vol": 0.28})
     for n, k in enumerate(chukhoa):

@@ -1,9 +1,9 @@
 {
  "anhCuoi": {
   "src": "v3/ket_0756.jpg",
-  "from": 63.38
+  "from": 72.02071875355765
  },
- "tongGiay": 64.18,
+ "tongGiay": 72.821,
  "sfx": [
   {
    "ten": "pop",
@@ -41,213 +41,208 @@
    "vol": 0.132
   },
   {
+   "ten": "luot",
+   "from": 9.17,
+   "vol": 0.099
+  },
+  {
    "ten": "ding",
-   "from": 9.59,
+   "from": 19.53071875355765,
    "vol": 0.083
   },
   {
    "ten": "luot",
-   "from": 10.329999999999998,
+   "from": 20.27071875355765,
    "vol": 0.099
   },
   {
    "ten": "pop",
-   "from": 10.679999999999998,
+   "from": 20.62071875355765,
    "vol": 0.115
   },
   {
    "ten": "go3",
-   "from": 11.459999999999999,
+   "from": 22.240718753557648,
    "vol": 0.092
   },
   {
    "ten": "go4",
-   "from": 12.299999999999999,
-   "vol": 0.092
-  },
-  {
-   "ten": "go5",
-   "from": 13.82,
+   "from": 23.760718753557647,
    "vol": 0.092
   },
   {
    "ten": "pop",
-   "from": 14.22,
+   "from": 24.16071875355765,
    "vol": 0.115
   },
   {
+   "ten": "go5",
+   "from": 25.010718753557647,
+   "vol": 0.092
+  },
+  {
    "ten": "go6",
-   "from": 15.07,
+   "from": 26.260718753557647,
    "vol": 0.092
   },
   {
    "ten": "go1",
-   "from": 16.32,
+   "from": 27.410718753557646,
    "vol": 0.092
   },
   {
    "ten": "go2",
-   "from": 17.47,
+   "from": 28.710718753557646,
    "vol": 0.092
+  },
+  {
+   "ten": "ding",
+   "from": 31.180718753557645,
+   "vol": 0.083
+  },
+  {
+   "ten": "ding",
+   "from": 33.950718753557645,
+   "vol": 0.073
+  },
+  {
+   "ten": "ding",
+   "from": 35.230718753557646,
+   "vol": 0.073
+  },
+  {
+   "ten": "luot",
+   "from": 37.07071875355764,
+   "vol": 0.099
   },
   {
    "ten": "go3",
-   "from": 18.77,
+   "from": 38.420718753557644,
    "vol": 0.092
+  },
+  {
+   "ten": "ding",
+   "from": 38.62071875355765,
+   "vol": 0.083
+  },
+  {
+   "ten": "luot",
+   "from": 41.170718753557644,
+   "vol": 0.099
+  },
+  {
+   "ten": "ding",
+   "from": 41.72071875355765,
+   "vol": 0.083
   },
   {
    "ten": "go4",
-   "from": 20.07,
+   "from": 43.32071875355764,
    "vol": 0.092
-  },
-  {
-   "ten": "ding",
-   "from": 22.54,
-   "vol": 0.083
-  },
-  {
-   "ten": "ding",
-   "from": 25.31,
-   "vol": 0.073
-  },
-  {
-   "ten": "ding",
-   "from": 26.59,
-   "vol": 0.073
-  },
-  {
-   "ten": "luot",
-   "from": 28.43,
-   "vol": 0.099
   },
   {
    "ten": "go5",
-   "from": 29.78,
+   "from": 45.22071875355764,
    "vol": 0.092
   },
   {
-   "ten": "ding",
-   "from": 29.980000000000004,
-   "vol": 0.083
-  },
-  {
-   "ten": "luot",
-   "from": 32.53,
-   "vol": 0.099
-  },
-  {
-   "ten": "ding",
-   "from": 33.080000000000005,
-   "vol": 0.083
+   "ten": "pop",
+   "from": 45.520718753557645,
+   "vol": 0.115
   },
   {
    "ten": "go6",
-   "from": 34.68,
+   "from": 47.32071875355764,
    "vol": 0.092
+  },
+  {
+   "ten": "luot",
+   "from": 48.770718753557645,
+   "vol": 0.099
+  },
+  {
+   "ten": "pop",
+   "from": 49.32071875355765,
+   "vol": 0.115
   },
   {
    "ten": "go1",
-   "from": 36.58,
-   "vol": 0.092
-  },
-  {
-   "ten": "pop",
-   "from": 36.88,
-   "vol": 0.115
-  },
-  {
-   "ten": "go2",
-   "from": 38.68,
-   "vol": 0.092
-  },
-  {
-   "ten": "luot",
-   "from": 40.13,
-   "vol": 0.099
-  },
-  {
-   "ten": "pop",
-   "from": 40.68000000000001,
-   "vol": 0.115
-  },
-  {
-   "ten": "go3",
-   "from": 42.480000000000004,
+   "from": 51.12071875355765,
    "vol": 0.092
   },
   {
    "ten": "ding",
-   "from": 43.080000000000005,
+   "from": 51.72071875355765,
+   "vol": 0.059
+  },
+  {
+   "ten": "go2",
+   "from": 53.32071875355765,
+   "vol": 0.092
+  },
+  {
+   "ten": "pop",
+   "from": 53.52071875355765,
+   "vol": 0.115
+  },
+  {
+   "ten": "ding",
+   "from": 53.92071875355765,
+   "vol": 0.059
+  },
+  {
+   "ten": "go3",
+   "from": 55.12071875355765,
+   "vol": 0.092
+  },
+  {
+   "ten": "ding",
+   "from": 55.72071875355765,
    "vol": 0.059
   },
   {
    "ten": "go4",
-   "from": 44.68000000000001,
-   "vol": 0.092
-  },
-  {
-   "ten": "pop",
-   "from": 44.88000000000001,
-   "vol": 0.115
-  },
-  {
-   "ten": "ding",
-   "from": 45.28000000000001,
-   "vol": 0.059
-  },
-  {
-   "ten": "go5",
-   "from": 46.480000000000004,
+   "from": 57.62071875355765,
    "vol": 0.092
   },
   {
    "ten": "ding",
-   "from": 47.080000000000005,
-   "vol": 0.059
-  },
-  {
-   "ten": "go6",
-   "from": 48.980000000000004,
-   "vol": 0.092
-  },
-  {
-   "ten": "ding",
-   "from": 49.580000000000005,
+   "from": 58.22071875355765,
    "vol": 0.059
   },
   {
    "ten": "luot",
-   "from": 51.230000000000004,
+   "from": 59.87071875355765,
    "vol": 0.099
   },
   {
    "ten": "shimmer",
-   "from": 51.68000000000001,
+   "from": 60.32071875355765,
    "vol": 0.132
   },
   {
-   "ten": "go1",
-   "from": 53.980000000000004,
+   "ten": "go5",
+   "from": 62.62071875355765,
    "vol": 0.092
   },
   {
    "ten": "pop",
-   "from": 54.38,
+   "from": 63.020718753557645,
    "vol": 0.115
   },
   {
    "ten": "luot",
-   "from": 56.830000000000005,
+   "from": 65.47071875355765,
    "vol": 0.099
   },
   {
    "ten": "pop",
-   "from": 58.28000000000001,
+   "from": 66.92071875355764,
    "vol": 0.115
   },
   {
    "ten": "chime",
-   "from": 61.730000000000004,
+   "from": 70.37071875355765,
    "vol": 0.132
   }
  ],
@@ -256,19 +251,26 @@
    "src": "v3/mc_0732.mp4",
    "from": 2.85,
    "in": 0.66,
-   "dur": 10.97,
+   "dur": 6.87,
    "zoom": 1.0
   },
   {
+   "src": "v3/mc_0732.mp4",
+   "from": 19.310718753557648,
+   "in": 7.18,
+   "dur": 4.450000000000001,
+   "zoom": 1.07
+  },
+  {
    "src": "v3/mc_0739.mp4",
-   "from": 21.22,
+   "from": 29.860718753557645,
    "in": 0.66,
    "dur": 3.7700000000000005,
    "zoom": 1.0
   },
   {
    "src": "v3/mc_0739.mp4",
-   "from": 24.99,
+   "from": 33.630718753557645,
    "in": 4.6,
    "dur": 3.990000000000001,
    "zoom": 1.07
@@ -282,7 +284,8 @@
    "mo": false,
    "ra": false,
    "vol": 0.35,
-   "k": "0697"
+   "k": "0697",
+   "noi": false
   },
   {
    "src": "v3/b_0742_1.mp4",
@@ -291,7 +294,8 @@
    "mo": false,
    "ra": false,
    "vol": 0.35,
-   "k": "0742"
+   "k": "0742",
+   "noi": false
   },
   {
    "src": "v3/b_0704_1.mp4",
@@ -300,223 +304,258 @@
    "mo": false,
    "ra": false,
    "vol": 0.35,
-   "k": "0704"
+   "k": "0704",
+   "noi": false
   },
   {
-   "src": "v3/b_0718_1.mp4",
+   "src": "v3/b_0713_1.mp4",
    "from": 5.4799999999999995,
    "dur": 2.2600000000000007,
    "mo": true,
    "ra": true,
    "vol": 0,
-   "k": "0718"
+   "k": "0713",
+   "noi": false
   },
   {
-   "src": "v3/b_0713_1.mp4",
-   "from": 10.579999999999998,
-   "dur": 0.8800000000000008,
+   "src": "v3/b_0718_1.mp4",
+   "from": 9.42,
+   "dur": 2.0362016263870113,
    "mo": true,
    "ra": false,
-   "vol": 0,
-   "k": "0713"
+   "vol": 0.2,
+   "k": "0718",
+   "noi": false
   },
   {
    "src": "v3/b_0718_2.mp4",
-   "from": 11.459999999999999,
-   "dur": 0.8399999999999999,
+   "from": 11.456201626387012,
+   "dur": 4.833333333333333,
    "mo": false,
    "ra": false,
+   "vol": 0.2,
+   "k": "0718",
+   "noi": true
+  },
+  {
+   "src": "v3/b_0718_3.mp4",
+   "from": 16.289534959720346,
+   "dur": 3.3211837938373017,
+   "mo": false,
+   "ra": true,
+   "vol": 0.2,
+   "k": "0718",
+   "noi": true
+  },
+  {
+   "src": "v3/b_0713_2.mp4",
+   "from": 20.52071875355765,
+   "dur": 1.7199999999999989,
+   "mo": true,
+   "ra": false,
    "vol": 0,
-   "k": "0718"
+   "k": "0713",
+   "noi": false
   },
   {
    "src": "v3/b_0743_1.mp4",
-   "from": 12.299999999999999,
-   "dur": 1.5200000000000014,
+   "from": 22.240718753557648,
+   "dur": 1.5199999999999996,
    "mo": false,
    "ra": false,
    "vol": 0,
-   "k": "0743"
+   "k": "0743",
+   "noi": false
   },
   {
    "src": "v3/b_0676_1.mp4",
-   "from": 13.82,
+   "from": 23.760718753557647,
    "dur": 1.25,
    "mo": false,
    "ra": false,
    "vol": 0.25,
-   "k": "0676"
+   "k": "0676",
+   "noi": false
   },
   {
    "src": "v3/b_0688_1.mp4",
-   "from": 15.07,
+   "from": 25.010718753557647,
    "dur": 1.25,
    "mo": false,
    "ra": false,
    "vol": 0.25,
-   "k": "0688"
+   "k": "0688",
+   "noi": false
   },
   {
    "src": "v3/b_0744_1.mp4",
-   "from": 16.32,
+   "from": 26.260718753557647,
    "dur": 1.15,
    "mo": false,
    "ra": false,
    "vol": 0.25,
-   "k": "0744"
-  },
-  {
-   "src": "v3/b_0718_3.mp4",
-   "from": 17.47,
-   "dur": 1.3,
-   "mo": false,
-   "ra": false,
-   "vol": 0.25,
-   "k": "0718"
+   "k": "0744",
+   "noi": false
   },
   {
    "src": "v3/b_0681_1.mp4",
-   "from": 18.77,
+   "from": 27.410718753557646,
    "dur": 1.3,
    "mo": false,
    "ra": false,
    "vol": 0.25,
-   "k": "0681"
+   "k": "0681",
+   "noi": false
   },
   {
    "src": "v3/b_0697_2.mp4",
-   "from": 20.07,
+   "from": 28.710718753557646,
    "dur": 1.8,
    "mo": false,
    "ra": true,
    "vol": 0.25,
-   "k": "0697"
+   "k": "0697",
+   "noi": false
   },
   {
    "src": "v3/b_0704_2.mp4",
-   "from": 28.68,
+   "from": 37.32071875355764,
    "dur": 1.1,
    "mo": true,
    "ra": false,
    "vol": 0.25,
-   "k": "0704"
+   "k": "0704",
+   "noi": false
   },
   {
    "src": "v3/b_0700_1.mp4",
-   "from": 29.78,
+   "from": 38.420718753557644,
    "dur": 3.3,
    "mo": false,
    "ra": false,
    "vol": 1.0,
-   "k": "0700"
+   "k": "0700",
+   "noi": false
   },
   {
    "src": "v3/b_0723_1.mp4",
-   "from": 32.78,
+   "from": 41.420718753557644,
    "dur": 1.9,
    "mo": true,
    "ra": false,
    "vol": 0.25,
-   "k": "0723"
+   "k": "0723",
+   "noi": false
   },
   {
    "src": "v3/b_0733_1.mp4",
-   "from": 34.68,
+   "from": 43.32071875355764,
    "dur": 1.9,
    "mo": false,
    "ra": false,
    "vol": 0.25,
-   "k": "0733"
+   "k": "0733",
+   "noi": false
   },
   {
    "src": "v3/b_0735_1.mp4",
-   "from": 36.58,
+   "from": 45.22071875355764,
    "dur": 2.1,
    "mo": false,
    "ra": false,
    "vol": 0.25,
-   "k": "0735"
+   "k": "0735",
+   "noi": false
   },
   {
    "src": "v3/b_0742_2.mp4",
-   "from": 38.68,
+   "from": 47.32071875355764,
    "dur": 2.0,
    "mo": false,
    "ra": false,
    "vol": 0.25,
-   "k": "0742"
+   "k": "0742",
+   "noi": false
   },
   {
    "src": "v3/b_0745_1.mp4",
-   "from": 40.38,
+   "from": 49.020718753557645,
    "dur": 2.1,
    "mo": true,
    "ra": false,
    "vol": 0.3,
-   "k": "0745"
+   "k": "0745",
+   "noi": false
   },
   {
    "src": "v3/b_0749_1.mp4",
-   "from": 42.480000000000004,
+   "from": 51.12071875355765,
    "dur": 2.2,
    "mo": false,
    "ra": false,
    "vol": 0.3,
-   "k": "0749"
+   "k": "0749",
+   "noi": false
   },
   {
    "src": "v3/b_0750_1.mp4",
-   "from": 44.68000000000001,
+   "from": 53.32071875355765,
    "dur": 1.8,
    "mo": false,
    "ra": false,
    "vol": 0.3,
-   "k": "0750"
+   "k": "0750",
+   "noi": false
   },
   {
    "src": "v3/b_0751_1.mp4",
-   "from": 46.480000000000004,
+   "from": 55.12071875355765,
    "dur": 2.5,
    "mo": false,
    "ra": false,
    "vol": 0.3,
-   "k": "0751"
+   "k": "0751",
+   "noi": false
   },
   {
    "src": "v3/b_0752_1.mp4",
-   "from": 48.980000000000004,
+   "from": 57.62071875355765,
    "dur": 2.8,
    "mo": false,
    "ra": false,
    "vol": 0.3,
-   "k": "0752"
+   "k": "0752",
+   "noi": false
   },
   {
    "src": "v3/b_0671_1.mp4",
-   "from": 51.480000000000004,
+   "from": 60.12071875355765,
    "dur": 2.5,
    "mo": true,
    "ra": false,
    "vol": 0.3,
-   "k": "0671"
+   "k": "0671",
+   "noi": false
   },
   {
    "src": "v3/b_0754_1.mp4",
-   "from": 53.980000000000004,
+   "from": 62.62071875355765,
    "dur": 3.4,
    "mo": false,
    "ra": false,
    "vol": 1.0,
-   "k": "0754"
+   "k": "0754",
+   "noi": false
   },
   {
    "src": "v3/b_0756_1.mp4",
-   "from": 57.080000000000005,
+   "from": 65.72071875355765,
    "dur": 6.3,
    "mo": true,
    "ra": false,
    "vol": 1.0,
-   "k": "0756"
+   "k": "0756",
+   "noi": false
   }
  ],
  "phuDe": [
@@ -711,520 +750,520 @@
   },
   {
    "text": " Ngay",
-   "startMs": 9490,
-   "endMs": 9850,
-   "timestampMs": 9490,
+   "startMs": 19431,
+   "endMs": 19791,
+   "timestampMs": 19431,
    "confidence": 1
   },
   {
    "text": " từ",
-   "startMs": 9850,
-   "endMs": 9970,
-   "timestampMs": 9850,
+   "startMs": 19791,
+   "endMs": 19911,
+   "timestampMs": 19791,
    "confidence": 1
   },
   {
    "text": " 9h",
-   "startMs": 9970,
-   "endMs": 10210,
-   "timestampMs": 9970,
+   "startMs": 19911,
+   "endMs": 20151,
+   "timestampMs": 19911,
    "confidence": 1
   },
   {
    "text": " sáng,",
-   "startMs": 10210,
-   "endMs": 10530,
-   "timestampMs": 10210,
+   "startMs": 20151,
+   "endMs": 20471,
+   "timestampMs": 20151,
    "confidence": 1
   },
   {
    "text": " rất",
-   "startMs": 10630,
-   "endMs": 10730,
-   "timestampMs": 10630,
+   "startMs": 20571,
+   "endMs": 20671,
+   "timestampMs": 20571,
    "confidence": 1
   },
   {
    "text": " đông",
-   "startMs": 10730,
-   "endMs": 10870,
-   "timestampMs": 10730,
+   "startMs": 20671,
+   "endMs": 20811,
+   "timestampMs": 20671,
    "confidence": 1
   },
   {
    "text": " khách",
-   "startMs": 10870,
-   "endMs": 11030,
-   "timestampMs": 10870,
+   "startMs": 20811,
+   "endMs": 20971,
+   "timestampMs": 20811,
    "confidence": 1
   },
   {
    "text": " hàng",
-   "startMs": 11030,
-   "endMs": 11230,
-   "timestampMs": 11030,
+   "startMs": 20971,
+   "endMs": 21171,
+   "timestampMs": 20971,
    "confidence": 1
   },
   {
    "text": " đã",
-   "startMs": 11230,
-   "endMs": 11390,
-   "timestampMs": 11230,
+   "startMs": 21171,
+   "endMs": 21331,
+   "timestampMs": 21171,
    "confidence": 1
   },
   {
    "text": " có",
-   "startMs": 11390,
-   "endMs": 11510,
-   "timestampMs": 11390,
+   "startMs": 21331,
+   "endMs": 21451,
+   "timestampMs": 21331,
    "confidence": 1
   },
   {
    "text": " mặt",
-   "startMs": 11510,
-   "endMs": 11630,
-   "timestampMs": 11510,
+   "startMs": 21451,
+   "endMs": 21571,
+   "timestampMs": 21451,
    "confidence": 1
   },
   {
    "text": " tại",
-   "startMs": 11630,
-   "endMs": 11770,
-   "timestampMs": 11630,
+   "startMs": 21571,
+   "endMs": 21711,
+   "timestampMs": 21571,
    "confidence": 1
   },
   {
    "text": " sự",
-   "startMs": 11770,
-   "endMs": 11970,
-   "timestampMs": 11770,
+   "startMs": 21711,
+   "endMs": 21911,
+   "timestampMs": 21711,
    "confidence": 1
   },
   {
    "text": " kiện",
-   "startMs": 11970,
-   "endMs": 12210,
-   "timestampMs": 11970,
+   "startMs": 21911,
+   "endMs": 22151,
+   "timestampMs": 21911,
    "confidence": 1
   },
   {
    "text": " để",
-   "startMs": 12210,
-   "endMs": 12350,
-   "timestampMs": 12210,
+   "startMs": 22151,
+   "endMs": 22291,
+   "timestampMs": 22151,
    "confidence": 1
   },
   {
    "text": " cập",
-   "startMs": 12350,
-   "endMs": 12530,
-   "timestampMs": 12350,
+   "startMs": 22291,
+   "endMs": 22471,
+   "timestampMs": 22291,
    "confidence": 1
   },
   {
    "text": " nhật",
-   "startMs": 12530,
-   "endMs": 12650,
-   "timestampMs": 12530,
+   "startMs": 22471,
+   "endMs": 22591,
+   "timestampMs": 22471,
    "confidence": 1
   },
   {
    "text": " thông",
-   "startMs": 12650,
-   "endMs": 12810,
-   "timestampMs": 12650,
+   "startMs": 22591,
+   "endMs": 22751,
+   "timestampMs": 22591,
    "confidence": 1
   },
   {
    "text": " tin",
-   "startMs": 12810,
-   "endMs": 12990,
-   "timestampMs": 12810,
+   "startMs": 22751,
+   "endMs": 22931,
+   "timestampMs": 22751,
    "confidence": 1
   },
   {
    "text": " về",
-   "startMs": 12990,
-   "endMs": 13190,
-   "timestampMs": 12990,
+   "startMs": 22931,
+   "endMs": 23131,
+   "timestampMs": 22931,
    "confidence": 1
   },
   {
    "text": " dự",
-   "startMs": 13190,
-   "endMs": 13430,
-   "timestampMs": 13190,
+   "startMs": 23131,
+   "endMs": 23371,
+   "timestampMs": 23131,
    "confidence": 1
   },
   {
    "text": " án.",
-   "startMs": 13430,
-   "endMs": 13670,
-   "timestampMs": 13430,
+   "startMs": 23371,
+   "endMs": 23611,
+   "timestampMs": 23371,
    "confidence": 1
   },
   {
    "text": " Sự",
-   "startMs": 21340,
-   "endMs": 21860,
-   "timestampMs": 21340,
+   "startMs": 29981,
+   "endMs": 30501,
+   "timestampMs": 29981,
    "confidence": 1
   },
   {
    "text": " kiện",
-   "startMs": 21860,
-   "endMs": 22080,
-   "timestampMs": 21860,
+   "startMs": 30501,
+   "endMs": 30721,
+   "timestampMs": 30501,
    "confidence": 1
   },
   {
    "text": " chia",
-   "startMs": 22080,
-   "endMs": 22260,
-   "timestampMs": 22080,
+   "startMs": 30721,
+   "endMs": 30901,
+   "timestampMs": 30721,
    "confidence": 1
   },
   {
    "text": " sẻ",
-   "startMs": 22260,
-   "endMs": 22440,
-   "timestampMs": 22260,
+   "startMs": 30901,
+   "endMs": 31081,
+   "timestampMs": 30901,
    "confidence": 1
   },
   {
    "text": " tập",
-   "startMs": 22440,
-   "endMs": 22640,
-   "timestampMs": 22440,
+   "startMs": 31081,
+   "endMs": 31281,
+   "timestampMs": 31081,
    "confidence": 1
   },
   {
    "text": " trung",
-   "startMs": 22640,
-   "endMs": 22840,
-   "timestampMs": 22640,
+   "startMs": 31281,
+   "endMs": 31481,
+   "timestampMs": 31281,
    "confidence": 1
   },
   {
    "text": " vào",
-   "startMs": 22840,
-   "endMs": 23000,
-   "timestampMs": 22840,
+   "startMs": 31481,
+   "endMs": 31641,
+   "timestampMs": 31481,
    "confidence": 1
   },
   {
    "text": " hai",
-   "startMs": 23000,
-   "endMs": 23180,
-   "timestampMs": 23000,
+   "startMs": 31641,
+   "endMs": 31821,
+   "timestampMs": 31641,
    "confidence": 1
   },
   {
    "text": " phần",
-   "startMs": 23180,
-   "endMs": 23360,
-   "timestampMs": 23180,
+   "startMs": 31821,
+   "endMs": 32001,
+   "timestampMs": 31821,
    "confidence": 1
   },
   {
    "text": " nội",
-   "startMs": 23360,
-   "endMs": 23520,
-   "timestampMs": 23360,
+   "startMs": 32001,
+   "endMs": 32161,
+   "timestampMs": 32001,
    "confidence": 1
   },
   {
    "text": " dung",
-   "startMs": 23520,
-   "endMs": 23740,
-   "timestampMs": 23520,
+   "startMs": 32161,
+   "endMs": 32381,
+   "timestampMs": 32161,
    "confidence": 1
   },
   {
    "text": " mà",
-   "startMs": 23740,
-   "endMs": 23900,
-   "timestampMs": 23740,
+   "startMs": 32381,
+   "endMs": 32541,
+   "timestampMs": 32381,
    "confidence": 1
   },
   {
    "text": " khách",
-   "startMs": 23900,
-   "endMs": 24060,
-   "timestampMs": 23900,
+   "startMs": 32541,
+   "endMs": 32701,
+   "timestampMs": 32541,
    "confidence": 1
   },
   {
    "text": " hàng",
-   "startMs": 24060,
-   "endMs": 24220,
-   "timestampMs": 24060,
+   "startMs": 32701,
+   "endMs": 32861,
+   "timestampMs": 32701,
    "confidence": 1
   },
   {
    "text": " quan",
-   "startMs": 24220,
-   "endMs": 24400,
-   "timestampMs": 24220,
+   "startMs": 32861,
+   "endMs": 33041,
+   "timestampMs": 32861,
    "confidence": 1
   },
   {
    "text": " tâm",
-   "startMs": 24400,
-   "endMs": 24620,
-   "timestampMs": 24400,
+   "startMs": 33041,
+   "endMs": 33261,
+   "timestampMs": 33041,
    "confidence": 1
   },
   {
    "text": " nhất,",
-   "startMs": 24620,
-   "endMs": 24840,
-   "timestampMs": 24620,
+   "startMs": 33261,
+   "endMs": 33481,
+   "timestampMs": 33261,
    "confidence": 1
   },
   {
    "text": " tiềm",
-   "startMs": 25110,
-   "endMs": 25310,
-   "timestampMs": 25110,
+   "startMs": 33751,
+   "endMs": 33951,
+   "timestampMs": 33751,
    "confidence": 1
   },
   {
    "text": " năng",
-   "startMs": 25310,
-   "endMs": 25490,
-   "timestampMs": 25310,
+   "startMs": 33951,
+   "endMs": 34131,
+   "timestampMs": 33951,
    "confidence": 1
   },
   {
    "text": " của",
-   "startMs": 25490,
-   "endMs": 25630,
-   "timestampMs": 25490,
+   "startMs": 34131,
+   "endMs": 34271,
+   "timestampMs": 34131,
    "confidence": 1
   },
   {
    "text": " thị",
-   "startMs": 25630,
-   "endMs": 25810,
-   "timestampMs": 25630,
+   "startMs": 34271,
+   "endMs": 34451,
+   "timestampMs": 34271,
    "confidence": 1
   },
   {
    "text": " trường",
-   "startMs": 25810,
-   "endMs": 26050,
-   "timestampMs": 25810,
+   "startMs": 34451,
+   "endMs": 34691,
+   "timestampMs": 34451,
    "confidence": 1
   },
   {
    "text": " Hạ",
-   "startMs": 26050,
-   "endMs": 26210,
-   "timestampMs": 26050,
+   "startMs": 34691,
+   "endMs": 34851,
+   "timestampMs": 34691,
    "confidence": 1
   },
   {
    "text": " Long",
-   "startMs": 26210,
-   "endMs": 26390,
-   "timestampMs": 26210,
+   "startMs": 34851,
+   "endMs": 35031,
+   "timestampMs": 34851,
    "confidence": 1
   },
   {
    "text": " và",
-   "startMs": 26390,
-   "endMs": 26830,
-   "timestampMs": 26390,
+   "startMs": 35031,
+   "endMs": 35471,
+   "timestampMs": 35031,
    "confidence": 1
   },
   {
    "text": " chính",
-   "startMs": 26830,
-   "endMs": 27050,
-   "timestampMs": 26830,
+   "startMs": 35471,
+   "endMs": 35691,
+   "timestampMs": 35471,
    "confidence": 1
   },
   {
    "text": " sách",
-   "startMs": 27050,
-   "endMs": 27290,
-   "timestampMs": 27050,
+   "startMs": 35691,
+   "endMs": 35931,
+   "timestampMs": 35691,
    "confidence": 1
   },
   {
    "text": " bán",
-   "startMs": 27290,
-   "endMs": 27450,
-   "timestampMs": 27290,
+   "startMs": 35931,
+   "endMs": 36091,
+   "timestampMs": 35931,
    "confidence": 1
   },
   {
    "text": " hàng",
-   "startMs": 27450,
-   "endMs": 27590,
-   "timestampMs": 27450,
+   "startMs": 36091,
+   "endMs": 36231,
+   "timestampMs": 36091,
    "confidence": 1
   },
   {
    "text": " mới",
-   "startMs": 27590,
-   "endMs": 27850,
-   "timestampMs": 27590,
+   "startMs": 36231,
+   "endMs": 36491,
+   "timestampMs": 36231,
    "confidence": 1
   },
   {
    "text": " của",
-   "startMs": 27850,
-   "endMs": 28050,
-   "timestampMs": 27850,
+   "startMs": 36491,
+   "endMs": 36691,
+   "timestampMs": 36491,
    "confidence": 1
   },
   {
    "text": " dự",
-   "startMs": 28050,
-   "endMs": 28290,
-   "timestampMs": 28050,
+   "startMs": 36691,
+   "endMs": 36931,
+   "timestampMs": 36691,
    "confidence": 1
   },
   {
    "text": " án.",
-   "startMs": 28290,
-   "endMs": 28530,
-   "timestampMs": 28290,
+   "startMs": 36931,
+   "endMs": 37171,
+   "timestampMs": 36931,
    "confidence": 1
   },
   {
    "text": " Bất",
-   "startMs": 30010,
-   "endMs": 30410,
-   "timestampMs": 30010,
+   "startMs": 38651,
+   "endMs": 39051,
+   "timestampMs": 38651,
    "confidence": 1
   },
   {
    "text": " động",
-   "startMs": 30410,
-   "endMs": 30510,
-   "timestampMs": 30410,
+   "startMs": 39051,
+   "endMs": 39151,
+   "timestampMs": 39051,
    "confidence": 1
   },
   {
    "text": " sản",
-   "startMs": 30510,
-   "endMs": 30710,
-   "timestampMs": 30510,
+   "startMs": 39151,
+   "endMs": 39351,
+   "timestampMs": 39151,
    "confidence": 1
   },
   {
    "text": " dòng",
-   "startMs": 30710,
-   "endMs": 30890,
-   "timestampMs": 30710,
+   "startMs": 39351,
+   "endMs": 39531,
+   "timestampMs": 39351,
    "confidence": 1
   },
   {
    "text": " tiền",
-   "startMs": 30890,
-   "endMs": 31150,
-   "timestampMs": 30890,
+   "startMs": 39531,
+   "endMs": 39791,
+   "timestampMs": 39531,
    "confidence": 1
   },
   {
    "text": " là",
-   "startMs": 31150,
-   "endMs": 31530,
-   "timestampMs": 31150,
+   "startMs": 39791,
+   "endMs": 40171,
+   "timestampMs": 39791,
    "confidence": 1
   },
   {
    "text": " sự",
-   "startMs": 31530,
-   "endMs": 31710,
-   "timestampMs": 31530,
+   "startMs": 40171,
+   "endMs": 40351,
+   "timestampMs": 40171,
    "confidence": 1
   },
   {
    "text": " lựa",
-   "startMs": 31710,
-   "endMs": 31910,
-   "timestampMs": 31710,
+   "startMs": 40351,
+   "endMs": 40551,
+   "timestampMs": 40351,
    "confidence": 1
   },
   {
    "text": " chọn",
-   "startMs": 31910,
-   "endMs": 32130,
-   "timestampMs": 31910,
+   "startMs": 40551,
+   "endMs": 40771,
+   "timestampMs": 40551,
    "confidence": 1
   },
   {
    "text": " sáng",
-   "startMs": 32130,
-   "endMs": 32590,
-   "timestampMs": 32130,
+   "startMs": 40771,
+   "endMs": 41231,
+   "timestampMs": 40771,
    "confidence": 1
   },
   {
    "text": " suốt.",
-   "startMs": 32590,
-   "endMs": 32810,
-   "timestampMs": 32590,
+   "startMs": 41231,
+   "endMs": 41451,
+   "timestampMs": 41231,
    "confidence": 1
   },
   {
    "text": " Tự",
-   "startMs": 57080,
-   "endMs": 57780,
-   "timestampMs": 57080,
+   "startMs": 65721,
+   "endMs": 66421,
+   "timestampMs": 65721,
    "confidence": 1
   },
   {
    "text": " doanh",
-   "startMs": 57780,
-   "endMs": 58180,
-   "timestampMs": 57780,
+   "startMs": 66421,
+   "endMs": 66821,
+   "timestampMs": 66421,
    "confidence": 1
   },
   {
    "text": " Toàn",
-   "startMs": 58180,
-   "endMs": 58580,
-   "timestampMs": 58180,
+   "startMs": 66821,
+   "endMs": 67221,
+   "timestampMs": 66821,
    "confidence": 1
   },
   {
    "text": " quốc,",
-   "startMs": 58580,
-   "endMs": 59040,
-   "timestampMs": 58580,
+   "startMs": 67221,
+   "endMs": 67681,
+   "timestampMs": 67221,
    "confidence": 1
   },
   {
    "text": " quyết",
-   "startMs": 59320,
-   "endMs": 59740,
-   "timestampMs": 59320,
+   "startMs": 67961,
+   "endMs": 68381,
+   "timestampMs": 67961,
    "confidence": 1
   },
   {
    "text": " thắng,",
-   "startMs": 59740,
-   "endMs": 60180,
-   "timestampMs": 59740,
+   "startMs": 68381,
+   "endMs": 68821,
+   "timestampMs": 68381,
    "confidence": 1
   },
   {
    "text": " quyết",
-   "startMs": 60340,
-   "endMs": 60700,
-   "timestampMs": 60340,
+   "startMs": 68981,
+   "endMs": 69341,
+   "timestampMs": 68981,
    "confidence": 1
   },
   {
    "text": " thắng!",
-   "startMs": 60700,
-   "endMs": 61720,
-   "timestampMs": 60700,
+   "startMs": 69341,
+   "endMs": 70361,
+   "timestampMs": 69341,
    "confidence": 1
   }
  ],
@@ -1302,7 +1341,7 @@
    "mau": "xanh"
   },
   {
-   "from": 9.49,
+   "from": 19.43071875355765,
    "dur": 1.3399999999999999,
    "dong": [
     [
@@ -1319,8 +1358,8 @@
    "mau": "xanh"
   },
   {
-   "from": 10.579999999999998,
-   "dur": 1.7200000000000006,
+   "from": 20.52071875355765,
+   "dur": 1.7199999999999989,
    "dong": [
     [
      "nho",
@@ -1336,8 +1375,8 @@
    "mau": "xanh"
   },
   {
-   "from": 12.299999999999999,
-   "dur": 1.9200000000000017,
+   "from": 22.240718753557648,
+   "dur": 1.9199999999999982,
    "dong": [
     [
      "nho",
@@ -1353,7 +1392,7 @@
    "mau": "xanh"
   },
   {
-   "from": 14.120000000000001,
+   "from": 24.060718753557648,
    "dur": 2.0,
    "dong": [
     [
@@ -1370,7 +1409,7 @@
    "mau": "xanh"
   },
   {
-   "from": 22.439999999999998,
+   "from": 31.080718753557644,
    "dur": 1.4800000000000004,
    "dong": [
     [
@@ -1387,7 +1426,7 @@
    "mau": "xanh"
   },
   {
-   "from": 29.880000000000003,
+   "from": 38.520718753557645,
    "dur": 1.5,
    "dong": [
     [
@@ -1408,7 +1447,7 @@
    "mau": "xanh"
   },
   {
-   "from": 32.980000000000004,
+   "from": 41.62071875355765,
    "dur": 1.5,
    "dong": [
     [
@@ -1429,7 +1468,7 @@
    "mau": "xanh"
   },
   {
-   "from": 36.78,
+   "from": 45.420718753557644,
    "dur": 1.3999999999999986,
    "dong": [
     [
@@ -1446,7 +1485,7 @@
    "mau": "cam"
   },
   {
-   "from": 40.580000000000005,
+   "from": 49.22071875355765,
    "dur": 1.3999999999999986,
    "dong": [
     [
@@ -1463,7 +1502,7 @@
    "mau": "cam"
   },
   {
-   "from": 44.78000000000001,
+   "from": 53.42071875355765,
    "dur": 1.5,
    "dong": [
     [
@@ -1480,7 +1519,7 @@
    "mau": "cam"
   },
   {
-   "from": 51.68000000000001,
+   "from": 60.32071875355765,
    "dur": 1.3999999999999986,
    "dong": [
     [
@@ -1497,8 +1536,8 @@
    "mau": "cam"
   },
   {
-   "from": 54.28,
-   "dur": 1.5,
+   "from": 62.920718753557644,
+   "dur": 1.500000000000007,
    "dong": [
     [
      "to",
@@ -1510,7 +1549,7 @@
    "mau": "cam"
   },
   {
-   "from": 58.18000000000001,
+   "from": 66.82071875355764,
    "dur": 3.5,
    "dong": [
     [
@@ -1529,7 +1568,7 @@
  ],
  "the": [
   {
-   "from": 25.06,
+   "from": 33.700718753557645,
    "dur": 4.17,
    "so": "01",
    "nho": "Tiềm năng",
@@ -1537,7 +1576,7 @@
    "hang": 0
   },
   {
-   "from": 26.34,
+   "from": 34.980718753557646,
    "dur": 2.8899999999999992,
    "so": "02",
    "nho": "Chính sách",
@@ -1547,11 +1586,11 @@
  ],
  "hookHet": 2.85,
  "thanhTen": {
-  "from": 57.480000000000004,
-  "dur": 6.700000000000003
+  "from": 66.12071875355765,
+  "dur": 6.699999999999989
  },
  "logoCuoi": {
-  "from": 61.730000000000004,
-  "dur": 2.450000000000003
+  "from": 70.37071875355765,
+  "dur": 2.4499999999999886
  }
 }
